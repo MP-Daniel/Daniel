@@ -18,6 +18,9 @@ import { TypeOrmModule } from '@nestjs/typeorm';
         synchronize: true,
         autoLoadEntities: true,
         //logging: true,
+        ssl: {
+          rejectUnauthorized: false,
+        },
       }),
     }),
   ],
